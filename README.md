@@ -1,11 +1,27 @@
-# NTRO PS26155 — AI-Driven Multi-Vendor Network Security Compliance Auditor
+# NTRO PS26155 — Network Security Compliance Auditor
 
-An offline, air-gapped, multi-vendor network security compliance auditing engine featuring deterministic rule evaluation (CIS Benchmarks, DISA STIG, NIST SP 800-53), human-in-the-loop AI assistance, cryptographic SHA-256 audit chaining, non-repudiation verification, and canonical multi-framework reporting.
+An offline network-configuration auditor for multiple vendors. It evaluates security
+controls deterministically, consolidates evidence across compliance frameworks, and
+provides an operator console for review. AI assistance is kept separate from the
+rule-evaluation decision path.
 
 > 🌐 **Live Evaluator Presentation Portal:** [https://balrajukonne2629.github.io/SIH2026-PS155/](https://balrajukonne2629.github.io/SIH2026-PS155/)  
 > 📸 **Operational UI Screenshots & Walkthrough:** [screenshots.md](screenshots.md)
 
----
+## My contribution
+
+My work on this repository spans the core audit engine and its evaluator-facing
+experience:
+
+- Built the vendor registry and unified configuration-ingestion boundary, with adapters
+  for the vendors registered by the application (`src/vendor_registry.py`,
+  `src/vendor_adapter.py`).
+- Implemented deterministic multi-framework aggregation and consolidated audit evidence
+  (`src/compliance_aggregator.py`).
+- Contributed to the backend API and operator workflows, including authentication,
+  audit lifecycle, and the frontend console (`src/main.py`, `frontend/`).
+- Added verification coverage and evaluator-facing architecture, operational, and
+  walkthrough documentation.
 
 ## Canonical Repository Structure
 
